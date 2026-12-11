@@ -359,7 +359,7 @@ class observed(object):
             print("\t LST to HA,zenith distance")
     #Elise's addition to help handling single hexes
         try:
-            if len(self.ra) > 1:
+            if len(self.ra) >= 1:
                 ha = lst - ra
                 zd = self.zenithDistance(ha, dec, latitude)
                 ix = np.nonzero(ha > 180.*2*np.pi/360.)
